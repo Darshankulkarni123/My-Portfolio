@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darshan Chandrakanth Kulkarni | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Darshan Chandrakanth Kulkarni - Information Science Engineering student specializing in Computer Vision, Machine Learning, Python, and AI applications.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Canvas Grid -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-code">&lt;</span>Darshan<span class="logo-accent">.AI</span><span class="logo-code">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects & Demos</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link btn-nav">Contact Me</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-content-centered text-center">
+            <div class="badge-status">
+                <span class="pulse-dot"></span> Open for AI/ML Internships
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Darshan Chandrakanth Kulkarni</span>
+            </h1>
+            <h2 class="hero-subtitle">
+                AI/ML Engineer & Information Science Undergrad
+            </h2>
+            <p class="hero-bio">
+                Information Science and Engineering student (CGPA 8.9/10) specializing in Machine Learning, Computer Vision, and Python systems — building end-to-end applications from data cleaning to live model deployment.
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number">8.9<small>/10</small></span>
+                    <span class="stat-label">B.E. CGPA</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">95<small>%</small></span>
+                    <span class="stat-label">CV Gesture Acc.</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">97<small>%</small></span>
+                    <span class="stat-label">Class XII Score</span>
+                </div>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View Projects & Demos</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary -->
+    <section class="section summary-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;summary&gt;</span>
+                <h2>Professional Overview</h2>
+                <p>Passionate about creating robust, hands-on ML systems that bridge academic theory with real-world utility.</p>
+            </div>
+
+            <div class="summary-card glass-panel">
+                <div class="summary-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="summary-text">
+                    <p>
+                        Information Science and Engineering student (<strong>CGPA 8.9/10</strong>) who enjoys building things with Python, especially where <strong>machine learning and computer vision</strong> meet real, hands-on problems.
+                    </p>
+                    <p>
+                        I've worked through the full cycle on independent projects — from cleaning up data to picking a model to actually getting something working end-to-end — most recently a gesture-recognition tool and a rule-based PC-building recommender. Looking for an <strong>AI/ML internship</strong> where I can keep learning by building, and put those skills to use on problems that matter outside of a classroom.
+                    </p>
+                </div>
+                <div class="summary-highlights">
+                    <div class="highlight-item">
+                        <span class="hl-title">Location</span>
+                        <span class="hl-value">Bengaluru, Karnataka, India</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="hl-title">Target Role</span>
+                        <span class="hl-value">AI / ML Intern / Developer</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="hl-title">Institution</span>
+                        <span class="hl-value">Don Bosco Inst. of Tech</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2>Technical Skill Set</h2>
+                <p>Core programming languages, frameworks, AI libraries, and engineering tools.</p>
+            </div>
+
+            <div class="skill-filters" id="skill-filters">
+                <button class="filter-btn active" data-filter="all">All Skills</button>
+                <button class="filter-btn" data-filter="ai">ML & AI</button>
+                <button class="filter-btn" data-filter="lang">Languages</button>
+                <button class="filter-btn" data-filter="tools">Tools & Platforms</button>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Languages -->
+                <div class="skill-card glass-panel" data-category="lang">
+                    <div class="skill-head">
+                        <div class="skill-icon py">Py</div>
+                        <h3>Python</h3>
+                    </div>
+                    <p>Primary language for ML, Computer Vision pipelines, data wrangling, and OOP scripts.</p>
+                    <div class="skill-level"><span style="width: 92%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="lang">
+                    <div class="skill-head">
+                        <div class="skill-icon java">Java</div>
+                        <h3>Java (OOP)</h3>
+                    </div>
+                    <p>Strong foundation in Object-Oriented Programming, modular structure, and algorithms.</p>
+                    <div class="skill-level"><span style="width: 85%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="lang">
+                    <div class="skill-head">
+                        <div class="skill-icon sql">SQL</div>
+                        <h3>SQL Basics</h3>
+                    </div>
+                    <p>Database querying, schema fundamentals, data retrieval, and data aggregation.</p>
+                    <div class="skill-level"><span style="width: 78%"></span></div>
+                </div>
+
+                <!-- ML / AI -->
+                <div class="skill-card glass-panel" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon cv">CV</div>
+                        <h3>Computer Vision</h3>
+                    </div>
+                    <p>Frame capture, landmark coordinate mapping, gesture tracking with OpenCV & MediaPipe.</p>
+                    <div class="skill-level"><span style="width: 90%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon ml">ML</div>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <p>Scikit-learn, supervised learning, model evaluation, accuracy metrics, and data processing.</p>
+                    <div class="skill-level"><span style="width: 88%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon genai">GenAI</div>
+                        <h3>Generative AI</h3>
+                    </div>
+                    <p>LLM prompt engineering, generative concepts, certified via Infosys Springboard.</p>
+                    <div class="skill-level"><span style="width: 82%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="ai">
+                    <div class="skill-head">
+                        <div class="skill-icon num">NP</div>
+                        <h3>NumPy & Pandas</h3>
+                    </div>
+                    <p>Matrix manipulations, array transformations, dataset cleaning, and exploratory analysis.</p>
+                    <div class="skill-level"><span style="width: 89%"></span></div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-card glass-panel" data-category="tools">
+                    <div class="skill-head">
+                        <div class="skill-icon git">Git</div>
+                        <h3>Git & GitHub</h3>
+                    </div>
+                    <p>Version control, commit history management, collaboration, and project repositories.</p>
+                    <div class="skill-level"><span style="width: 85%"></span></div>
+                </div>
+
+                <div class="skill-card glass-panel" data-category="tools">
+                    <div class="skill-head">
+                        <div class="skill-icon vsc">VSC</div>
+                        <h3>VS Code & Jupyter</h3>
+                    </div>
+                    <p>Day-to-day development IDE, code debugging, and interactive data notebook exploration.</p>
+                    <div class="skill-level"><span style="width: 94%"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Live Interactive Animated Canvas Visuals -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2>Projects & Live Visual Demos</h2>
+                <p>Interactive visual modules built directly into the project showcase cards.</p>
+            </div>
+
+            <div class="projects-stack">
+                <!-- PROJECT 1: AI-Based Gesture Control Mouse -->
+                <div class="project-card glass-panel">
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">Computer Vision</span>
+                            <span class="project-tag">AI Pipeline</span>
+                            <span class="badge-acc">90-95% Accuracy</span>
+                        </div>
+                        <h3 class="project-title">AI-Based Gesture Control Mouse</h3>
+                        <p class="project-desc">
+                            Built a real-time computer vision pipeline with OpenCV and MediaPipe that turns hand landmark coordinates into precise system cursor movements and custom desktop commands without physical contact.
+                        </p>
+                        
+                        <ul class="project-bullets">
+                            <li>
+                                <strong>Real-time Hand Tracking:</strong> Maps 21 MediaPipe hand landmarks in 3D space to control cursor displacement with high stability.
+                            </li>
+                            <li>
+                                <strong>3 Gesture Actions:</strong> Implemented smooth cursor motion, pinch-to-click, and gesture-triggered screenshot capture.
+                            </li>
+                            <li>
+                                <strong>Low-Latency CV Optimization:</strong> Spent significant tuning time on frame capture buffers, landmark filtering, and coordinate scaling to eliminate lag.
+                            </li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>MediaPipe</span>
+                            <span>Landmark Mapping</span>
+                            <span>Gesture Recognition</span>
+                        </div>
+                    </div>
+
+                    <!-- LIVE ANIMATED VISUAL 1: Interactive Hand Landmark Visualizer -->
+                    <div class="project-visual-block">
+                        <div class="visual-header">
+                            <span class="visual-title">
+                                <span class="live-dot"></span> Live Interactive CV Simulator
+                            </span>
+                            <div class="gesture-controls">
+                                <button class="btn-sm active" id="btn-gesture-move">Move Cursor</button>
+                                <button class="btn-sm" id="btn-gesture-click">Click</button>
+                                <button class="btn-sm" id="btn-gesture-snap">Screenshot</button>
+                            </div>
+                        </div>
+
+                        <div class="canvas-container">
+                            <canvas id="gesture-canvas" width="520" height="340"></canvas>
+                            <div class="canvas-overlay" id="gesture-overlay">
+                                <div class="hud-stat">
+                                    <span class="hud-label">FPS:</span>
+                                    <span class="hud-value" id="hud-fps">60</span>
+                                </div>
+                                <div class="hud-stat">
+                                    <span class="hud-label">Gesture Mode:</span>
+                                    <span class="hud-value cyan" id="hud-mode">Tracking (Move)</span>
+                                </div>
+                                <div class="hud-stat">
+                                    <span class="hud-label">Confidence:</span>
+                                    <span class="hud-value green" id="hud-conf">94.8%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="visual-hint">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                            <span>Move mouse over canvas to simulate hand skeleton tracking & click buttons to switch gestures!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: Build Your PC — Component Recommendation Engine -->
+                <div class="project-card glass-panel reverse">
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">Rule Engine</span>
+                            <span class="project-tag">OOP Architecture</span>
+                            <span class="badge-acc">5+ Pairing Checks</span>
+                        </div>
+                        <h3 class="project-title">Build Your PC — Component Recommendation Engine</h3>
+                        <p class="project-desc">
+                            A rule-based Python decision engine that recommends optimal, 100% compatible PC hardware (CPU, GPU, RAM, Motherboard, Storage) tailored to a user's budget and workload demands.
+                        </p>
+
+                        <ul class="project-bullets">
+                            <li>
+                                <strong>Automated Compatibility Checks:</strong> Programmed cross-validation rules for socket alignment, PCIe generation, TDP wattage, and RAM form factors.
+                            </li>
+                            <li>
+                                <strong>Workload Optimization:</strong> Smartly balances budget allocations between GPU and CPU based on target workloads (Gaming, AI Training, Video Editing).
+                            </li>
+                            <li>
+                                <strong>OOP Architecture:</strong> Modular component class design making hardware specs, pricing tables, and pairing rules effortlessly extensible.
+                            </li>
+                        </ul>
+
+                        <div class="project-tech-tags">
+                            <span>Python</span>
+                            <span>OOP Design</span>
+                            <span>Rule Engine</span>
+                            <span>Data Analysis</span>
+                            <span>Logic Verification</span>
+                        </div>
+                    </div>
+
+                    <!-- LIVE ANIMATED VISUAL 2: Interactive PC Compatibility & Energy Circuit Visualizer -->
+                    <div class="project-visual-block">
+                        <div class="visual-header">
+                            <span class="visual-title">
+                                <span class="live-dot"></span> Interactive Compatibility Circuit Engine
+                            </span>
+                        </div>
+
+                        <div class="pc-controls-bar">
+                            <div class="slider-group">
+                                <label for="budget-slider">Target Budget: <span id="budget-value" class="gradient-text">$1,500</span></label>
+                                <input type="range" id="budget-slider" min="500" max="3500" step="100" value="1500">
+                            </div>
+                            <div class="usecase-group">
+                                <label>Workload:</label>
+                                <div class="btn-group">
+                                    <button class="btn-chip active" data-workload="ai">AI Training</button>
+                                    <button class="btn-chip" data-workload="gaming">Gaming</button>
+                                    <button class="btn-chip" data-workload="editing">Video Editing</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="canvas-container">
+                            <canvas id="pc-builder-canvas" width="520" height="320"></canvas>
+                            <div class="canvas-overlay bottom" id="pc-overlay">
+                                <div class="pc-pairing-badge green" id="pc-status">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                    <span id="pc-status-text">Pairings Verified: Socket LGA1700 / DDR5 / PCIe 4.0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="visual-hint">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                            <span>Adjust budget & workload to see animated hardware energy channels and compatibility matrix recalculate live!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section education-section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;education & certs&gt;</span>
+                <h2>Academic Journey & Certifications</h2>
+                <p>Academic excellence and verified professional learning milestones.</p>
+            </div>
+
+            <div class="edu-grid">
+                <!-- Academic Qualifications -->
+                <div class="timeline-column glass-panel">
+                    <h3 class="col-title">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                        Education
+                    </h3>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023 - 2027 (Expected Graduation)</span>
+                                <h4>B.E. Information Science & Engineering</h4>
+                                <p class="institution">Don Bosco Institute of Technology, Bengaluru</p>
+                                <div class="grade-badge">CGPA: 8.9 / 10</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023</span>
+                                <h4>Class XII (Pre-University)</h4>
+                                <p class="institution">Karnataka State Board</p>
+                                <div class="grade-badge">Percentage: 97%</div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2021</span>
+                                <h4>Class X (SSLC)</h4>
+                                <p class="institution">Karnataka State Board</p>
+                                <div class="grade-badge">Percentage: 87%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications & Soft Skills -->
+                <div class="timeline-column glass-panel">
+                    <h3 class="col-title">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 15l-2 5l9-9l-9-9l2 5l-7 4z"/>
+                        </svg>
+                        Certifications & Strengths
+                    </h3>
+
+                    <div class="certs-list">
+                        <div class="cert-card">
+                            <div class="cert-icon">AI</div>
+                            <div class="cert-details">
+                                <h4>Artificial Intelligence</h4>
+                                <p class="cert-issuer">Infosys Springboard</p>
+                                <span class="cert-date">November 2025</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-card">
+                            <div class="cert-icon gen">Gen</div>
+                            <div class="cert-details">
+                                <h4>Introduction to Generative AI</h4>
+                                <p class="cert-issuer">Verified Certificate</p>
+                                <span class="cert-date">November 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="soft-skills-block">
+                        <h4>Soft Skills</h4>
+                        <div class="pill-cloud">
+                            <span class="pill">Communication</span>
+                            <span class="pill">Teamwork</span>
+                            <span class="pill">Problem Solving</span>
+                            <span class="pill">Fast Learner</span>
+                            <span class="pill">Time Management</span>
+                            <span class="pill">Adaptability</span>
+                        </div>
+
+                        <h4 class="mt-4">Languages Spoken</h4>
+                        <div class="pill-cloud">
+                            <span class="pill lang">English (Professional)</span>
+                            <span class="pill lang">Kannada (Native)</span>
+                            <span class="pill lang">Hindi (Fluent)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="contact-box glass-panel">
+                <div class="contact-header text-center">
+                    <span class="section-tag">&lt;contact&gt;</span>
+                    <h2>Let's Connect & Collaborate</h2>
+                    <p>Currently seeking AI/ML Internship opportunities in Bengaluru or Remote roles.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="info-label">Email Address</span>
+                                <a href="mailto:ckdarshan255@gmail.com" class="info-val">ckdarshan255@gmail.com</a>
+                            </div>
+                            <button class="copy-btn" onclick="copyText('ckdarshan255@gmail.com', 'Email copied!')" title="Copy Email">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="info-label">Phone Number</span>
+                                <a href="tel:+918073609700" class="info-val">+91 8073609700</a>
+                            </div>
+                            <button class="copy-btn" onclick="copyText('+918073609700', 'Phone number copied!')" title="Copy Phone">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="info-label">LinkedIn Profile</span>
+                                <a href="https://linkedin.com/in/darshan-chandrakanth-kulkarni-a2957b312" target="_blank" rel="noopener" class="info-val">linkedin.com/in/darshan-chandrakanth-kulkarni</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required placeholder="Hi Darshan, I'd like to discuss an AI/ML internship opportunity..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">
+                            <span>Send Message</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Darshan Chandrakanth Kulkarni. Built with precision, AI vision & web animation engines.</p>
+            <a href="#hero" class="back-to-top">
+                <span>Top</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="18 15 12 9 6 15"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gesture-anim.js"></script>
+    <script src="js/pc-builder-anim.js"></script>
+</body>
+</html>
